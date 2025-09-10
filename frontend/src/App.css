@@ -1,0 +1,90 @@
+:root {
+  --primary-color: #7f5af0;
+  --primary-hover: #5a3bd9;
+  --income-color: #06d6a0;
+  --expense-color: #ef476f;
+  --bg-color: #f9f9fb;
+  --text-color: #2d2d2d;
+}
+
+body {
+  background-color: var(--bg-color);
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+}
+
+.entry-box {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.transaction-type-button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.income-btn {
+  background-color: var(--income-color);
+  border-color: #038c6a;
+  color: black;
+}
+.income-btn:hover {
+  background-color: #04b486;
+}
+
+.expense-btn {
+  background-color: var(--expense-color);
+  border-color: #9b1d36;
+  color: black;
+}
+.expense-btn:hover {
+  background-color: #d93a61;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-field {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.submit-btn {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.submit-btn:hover {
+  background-color: var(--primary-hover);
+}
