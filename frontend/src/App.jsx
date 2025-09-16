@@ -1,9 +1,13 @@
 import EntryBox from "./components/EntryBox";
+import TransactionsPanel from "./components/TransactionsPanel";
 import "./App.css";
 
 function App() {
   return (
-    <EntryBox/>
+    <div className="left-side-container">
+      <TransactionsPanel />
+      <EntryBox />
+    </div>
   );
 }
 

@@ -36,7 +36,7 @@ app.post("/transaction", async (req, res) => {
 
 app.get("/transaction", async (req, res)=> {
     try {
-        const transactions = await transaction.find();
+        const transactions = await transaction.find().sort({transactionAt: -1});
         res.json(transactions);
     } catch (err) {
         console.error(err);
