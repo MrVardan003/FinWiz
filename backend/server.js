@@ -44,6 +44,10 @@ app.get("/transaction", async (req, res)=> {
     }
 });
 
+app.get("/", async(req, res)=> {
+    console.log(`Go to http://localhost:${PORT}/transaction for backend data and http://localhost:5173/ for the frontend.`)
+});
+
 app.listen(PORT, () => {
     console.log(`Running on http://localhost:${PORT}`);
 });
